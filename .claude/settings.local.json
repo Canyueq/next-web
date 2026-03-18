@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(cp -r temp/. .)",
+      "Bash(rm -rf temp)",
+      "Bash(cp:*)"
+    ]
+  }
+}
